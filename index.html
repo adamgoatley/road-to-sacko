@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Olde Guard: Road to Sacko</title>
+<meta name="description" content="The Olde Guard's race for the most losses. Week 12 standings, Sacko odds, and the Week 13 rooting guide.">
+<meta property="og:title" content="The Olde Guard: Road to Sacko">
+<meta property="og:description" content="Week 12 standings, conditional Sacko odds, the rooting guide, and The Sacko Times.">
+<meta name="theme-color" content="#141412">
+<style>
+:root{color-scheme:dark;--bg:#141412;--panel:#1d1d19;--edge:#383831;--ink:#f6f2e9;--muted:#bbb6aa;--hot:#ffc66e;--green:#aadaac;font:16px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}main,.wrap{width:min(1120px,calc(100% - 32px));margin:auto}a{color:inherit}button,select,textarea{font:inherit;color:inherit;background:#262622;border:1px solid #56564c;border-radius:6px;padding:.65rem .8rem;max-width:100%}button,select,summary{cursor:pointer}button:hover,a:hover{color:var(--hot)}:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+nav{border-bottom:1px solid var(--edge);background:#171714}nav .wrap{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;padding:14px 0}nav a{text-decoration:none;font-size:.875rem;color:var(--muted)}.brand{font-weight:850;color:var(--ink);margin-right:auto;letter-spacing:.05em}
+header{padding:clamp(3rem,8vw,6rem) 0 2rem;background:radial-gradient(ellipse at 78% 5%,#4d351c 0%,transparent 59%),var(--bg);border-bottom:1px solid var(--edge)}.kicker{color:var(--hot);font-weight:800;text-transform:uppercase;letter-spacing:.15em;font-size:.85rem;margin:0 0 .6rem}h1,h2,h3,p{overflow-wrap:anywhere}h1{font:900 clamp(3.2rem,11vw,8rem)/.84 system-ui,sans-serif;letter-spacing:-.085em;margin:.12em 0 .18em;text-transform:uppercase}h1 span{display:block;color:var(--hot)}header .intro{font-size:1.1rem;max-width:610px;color:#eee4d1}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:1.8rem}.card,.panel{background:var(--panel);border:1px solid var(--edge);border-radius:10px;padding:clamp(14px,3vw,24px)}.card strong{display:block;font-size:clamp(1.25rem,3vw,2rem);line-height:1.16;margin-top:.3rem}.muted,small{color:var(--muted)}small{font-size:.875rem}section{margin:2.8rem 0}h2{font:800 clamp(1.8rem,4.5vw,3rem)/1 system-ui;letter-spacing:-.055em;margin:0 0 .65em}h3{margin:.3rem 0 .7rem}p{margin:.5em 0 1em}.controls{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin:1rem 0}.controls label{font-weight:650}.scroll{overflow:auto;border:1px solid var(--edge);border-radius:8px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;background:var(--panel);text-align:left}th,td{padding:.7rem .85rem;border-bottom:1px solid var(--edge)}tr:last-child td{border-bottom:0}th{color:var(--muted);font-size:.875rem;white-space:nowrap}.num{text-align:right;white-space:nowrap}.team{display:flex;gap:.6rem;align-items:center;font-weight:700;min-width:8.4rem}.avatar{display:grid;place-items:center;width:29px;height:29px;flex-shrink:0;background:#3e3628;border-radius:50%;overflow:hidden;color:var(--hot);font-size:.8rem}.avatar img{width:100%;height:100%;object-fit:cover;grid-area:1/1}.avatar span{grid-area:1/1}.state{font-weight:700;color:var(--hot)}.safe{color:var(--green)}.heat{white-space:nowrap}.heat i{display:block;width:56px;height:4px;background:#494235;border-radius:8px;overflow:hidden;margin-top:.35rem}.heat i span{display:block;height:100%;background:var(--hot)}details{margin-top:1rem}summary{font-weight:750;color:var(--hot);padding:.4rem 0}textarea{display:block;width:100%;min-height:6rem;font-family:ui-monospace,monospace;margin:.5rem 0}.editorial{background:#eee4cc;color:#252018;border-radius:10px;padding:clamp(18px,5vw,48px)}.editorial h2{font:900 clamp(2.5rem,8vw,5.8rem)/.95 Georgia,serif;text-align:center;letter-spacing:-.065em;margin:.16em 0}.edition{text-align:center;border-block:1px solid #857961;margin:1rem 0;padding:.5rem;color:#554632}.editorial h3{font:700 clamp(1.6rem,4vw,2.4rem)/1.1 Georgia,serif}.edition-body{max-width:780px;margin:auto}.edition-body p{font-family:Georgia,serif;font-size:1.08rem}.root{list-style:none;padding:0;margin:0}.root li{display:flex;justify-content:space-between;gap:.7rem;padding:.65rem 0;border-top:1px solid var(--edge)}.root b{color:var(--hot)}.root .impact{white-space:nowrap}.chart svg{width:100%;display:block;max-height:310px}.chart-legend{display:flex;flex-wrap:wrap;gap:.6rem 1.25rem;list-style:none;padding:0;margin:.75rem 0}.chart-legend li{display:flex;align-items:center;gap:.5rem;font-size:.875rem}.chart-legend svg{flex-shrink:0}.history-table td,.history-table th{white-space:nowrap}.subtle{font-size:.875rem}.sharetext{white-space:pre-wrap}footer{color:var(--muted);padding:0 0 2rem}code{color:var(--hot)}
+@media(max-width:620px){nav .brand{width:100%}.cards{grid-template-columns:1fr;gap:8px}.card{display:flex;align-items:center;justify-content:space-between;gap:.75rem}.card strong{margin:0;text-align:right}th,td{padding:.6rem}#standings th:first-child,#standings td:first-child{position:sticky;left:0;background:#23231e;z-index:1}.root li{flex-wrap:wrap}}
+
+.panic-board{position:relative;isolation:isolate;overflow:hidden;padding:clamp(18px,4.5vw,44px);border:1px solid #845124;border-radius:14px;background:radial-gradient(ellipse at 88% 0%,#57231d 0%,transparent 56%),linear-gradient(150deg,#2d1d10,#1b1715 70%);box-shadow:inset 0 3px #f0a04e}
+.panic-board h2{font-size:clamp(2.35rem,8vw,5.5rem);margin:0 0 .2em;text-transform:uppercase;color:#fff1da}
+.panic-board .kicker{color:#ffc66e}.panic-board .muted{color:#e3caba}.panic-meta{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap}.panic-meta p{margin:0}
+.panic-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;list-style:none;padding:0;margin:1.25rem 0}
+.panic-card{min-width:0;border:1px solid #78523d;border-top:3px solid var(--alarm);background:#201a17;border-radius:9px;padding:clamp(11px,2vw,19px);display:flex;flex-direction:column;align-items:flex-start}
+.panic-tier{font-size:.875rem;font-weight:800;color:var(--alarm);margin-bottom:.6rem}.panic-card .team{min-width:0;overflow-wrap:anywhere}.panic-value{margin-top:auto;padding-top:.7rem;font-size:clamp(1.5rem,4vw,3.25rem);font-weight:900;line-height:1.02;letter-spacing:-.045em;color:#fff1da;font-variant-numeric:tabular-nums}.panic-meter{width:100%;height:7px;margin-top:.8rem;background:#453029;border-radius:30px;overflow:hidden}.panic-meter span{display:block;height:100%;background:linear-gradient(90deg,#e99c42,var(--alarm));border-radius:inherit}.panic-board .subtle{margin-bottom:0}
+@media(max-width:820px){.panic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:380px){.panic-grid{grid-template-columns:1fr}}
+
+[hidden]{display:none!important}
+nav a[aria-current="page"]{color:var(--hot)}
+.view-back{margin:0 0 1.25rem;color:var(--muted);font-size:.9rem}
+.view-back a{text-underline-offset:.22em}
+
+#standings{border-top:3px solid #e8a950}
+#standings thead{background:#35251b}
+#standings thead th{color:#f4d4a7}
+#standings tbody .danger-row td{background:#36231c}
+#standings tbody .danger-row td:first-child{box-shadow:inset 3px 0 #e69b57}
+#standings tbody .danger-row .any-odds{color:#ffd38c}
+#standings .any-odds{font-weight:850;font-size:1.08rem}
+.status-pill{display:inline-block;border-radius:5px;padding:.24rem .48rem;background:#403021;white-space:nowrap}
+.safe .status-pill{background:#26382c}
+.market-panel{border-color:#76502c;background:radial-gradient(ellipse at 90% 0%,#40291a 0%,transparent 48%),var(--panel)}
+#chart{border:1px solid #61462d;border-radius:8px;background:linear-gradient(180deg,#332017,#191816 72%);margin-top:1rem}
+#chartLegend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.55rem}
+#chartLegend li{border:1px solid #55402e;border-radius:7px;background:#241d18;padding:.6rem .75rem}
+.market-stat{display:block;font-weight:850;color:var(--ink)}
+.market-delta{display:block;color:var(--muted)}
+
+.meme-cards .card{display:block;text-align:left;background:linear-gradient(145deg,#36231b,#201a17 70%);border-color:#7c5432;border-top:3px solid #e8a950}
+.meme-emoji{display:block;font-size:1.85rem;line-height:1.15;margin-bottom:.55rem}
+.meme-cards h2{font-size:clamp(1.25rem,2.8vw,2.08rem);line-height:1.05;color:#ffda9d;margin:0}
+.meme-aside{font-size:.7em}
+.meme-cards p{color:#e2cbb3;font-size:.95rem;margin:.65rem 0 0}
+</style></head>
+<body>
+<nav aria-label="Sections"><div class="wrap"><a href="#dashboard" class="brand" data-view="dashboard">THE OLDE GUARD</a><a href="#panic">Panic</a><a href="#race">Race</a><a href="#market">Stock market</a><a href="#rooting" data-view="rooting">Rooting guide</a><a href="#times" data-view="times">The Sacko Times</a><a href="#share">Share</a></div></nav>
+<header id="dashboard"><div class="wrap">
+<p class="kicker">2026 season · Through Week 12</p>
+<h1>Road to <span>Sacko</span></h1>
+<p class="intro">Folks, the Sacko race is heating up. Tremendous drama. Most losses takes it, and if there’s a tie, everybody tied gets one. Every game through Week 17 counts.</p>
+<div class="cards meme-cards" aria-label="Week 12 league jokes">
+<article class="card"><span class="meme-emoji" aria-hidden="true">🏆🗑️</span><h2>Won the game.<br>Still winning Sacko.</h2><p>Pasier’s Titans won by 41 and still lead the league with 10 losses. Tremendous efficiency.</p></article>
+<article class="card"><span class="meme-emoji" aria-hidden="true">🧾🔍</span><h2>STOP THE COUNT<br><span class="meme-aside">(0.94 points ago)</span></h2><p>High Chance of CTE lost to Good Nabers by 0.94. The recount has been referred to the group chat.</p></article>
+<article class="card"><span class="meme-emoji" aria-hidden="true">☠️📈</span><h2>204.04 points.<br>One win.</h2><p>Dr Andre NoDick scored 127.24 more than Dark &amp; Stormy Daniels. Sleeper gave them the same receipt.</p></article>
+</div>
+</div></header>
+<main>
+<section id="panic" class="panic-board" aria-labelledby="panicTitle">
+<p class="kicker"><span aria-hidden="true">🚨🚨</span> Sacko alert</p>
+<h2 id="panicTitle">Panic Index <span aria-hidden="true">🔥</span></h2>
+<div class="panic-meta"><p>These teams are getting very nervous, folks.</p><p id="panicModel" class="muted"></p></div>
+<ol id="panicCards" class="panic-grid" aria-label="Four highest Sacko risks"></ol>
+<p class="subtle muted">The four highest chances of taking any Sacko, solo or shared. Each bar runs from 0% to 100%. <a href="#model">Change the win model</a>.</p>
+</section>
+<section id="race">
+<p class="kicker"><span aria-hidden="true">🚨</span> The race for last</p><h2>Standings &amp; Sacko odds <span aria-hidden="true">💥</span></h2>
+<p class="muted">Week 13 is in progress. All 14 regular-season fixtures in Weeks 13–14 are modeled as undecided. Postseason odds are conditional on the schedule model below.</p>
+<div class="controls"><label for="model">Win model</label><select id="model"><option value="perf">Performance-adjusted</option><option value="coin">Coin flip</option></select></div>
+<div class="scroll" id="standings" tabindex="0" role="region" aria-label="Scrollable Sacko standings"></div>
+<p class="subtle muted">Sorted by current losses, then team name. “Possible losses by Week 17” is the range of total losses you could finish with. “Safe” means mathematical safety from Sacko. Scroll the table for solo and shared odds and the Panic Index. Panic measures who has the most Sacko risk today, on a 0–100 scale using the selected model’s any-Sacko probability. Shared probabilities can sum above 100% across teams.</p>
+<details><summary>Safety and clinching scenarios by Week 17 loss total</summary>
+<p class="muted">The bounds hold across all schedules consistent with the two regular-season fixture slates and three postseason games per team, allowing any postseason opponent. Entering custom games changes the simulation. These broader guarantees still hold.</p>
+<div class="controls"><label for="scenarioTeam">Team</label><select id="scenarioTeam"></select></div><div id="scenarioRows" class="scroll"></div>
+</details>
+<details id="schedule"><summary>Schedule assumptions and custom matchups</summary>
+<p>Each postseason week has seven games. The provisional brackets in the export can change after Week 14. The championship byes and fifth-place game leave some teams without a bracket game in some weeks. The Week 15–17 raw rows are unverified placeholders. By default, the forecast randomly pairs all 14 teams each week and permits repeat opponents. This scenario represents one complete schedule model, without official bracket constraints.</p>
+<p>Enter confirmed games by roster ID, one game per line using <code>week team team</code> (for example <code>15 1 2</code>). Any unassigned teams are randomly paired within that week. Enter all seven games in each of the three weeks to use a fixed slate. Entries apply to this open page.</p>
+<details><summary>Roster IDs</summary><p id="rosters"></p></details>
+<label for="pairs">Postseason matchups</label><textarea id="pairs" placeholder="15 1 2" spellcheck="false"></textarea>
+<button id="apply">Apply matchups</button> <button id="reset">Reset to random pairings</button>
+<p id="scheduleStatus" role="status"></p>
+</details>
+</section>
+<section id="market">
+<p class="kicker"><span aria-hidden="true">🔔</span> Stock market</p><h2>Big moves in the Sacko market <span aria-hidden="true">📈</span></h2>
+<div class="panel market-panel"><div class="controls"><label for="marketTeam">Teams to show</label><select id="marketTeam"></select></div><div id="chart" class="chart"></div><ul id="chartLegend" class="chart-legend" aria-label="Chart legend"></ul><details><summary>View weekly odds as a table</summary><div class="scroll" id="chartTable" tabindex="0" role="region" aria-label="Weekly odds"></div></details></div>
+<p class="subtle muted">As-of snapshots after Weeks 1–12. Each point uses only scores completed by that week, preannounced regular-season pairings, and the original random-pairing postseason model. Custom fixtures apply only to the current forecast.</p>
+</section>
+<section id="rooting" aria-labelledby="rootTitle">
+<p class="view-back"><a href="#dashboard">Back to dashboard</a></p>
+<p class="kicker">Rooting guide</p><h2 id="rootTitle" tabindex="-1">Who are we rooting for, folks?</h2>
+<div class="panel"><div class="controls"><label for="rootTeam">Your team</label><select id="rootTeam"></select><label for="rootWeek">Week</label><select id="rootWeek"><option>13</option><option>14</option></select></div><p id="rootModel" class="subtle muted"></p><p id="rootNote" class="muted"></p><ol class="root" id="rootList"></ol></div>
+<p class="subtle muted">Each swing is the difference between your Sacko odds if one side wins and if the other side wins, using the selected model and schedule. The other games remain undecided. Small swings can reflect sampling noise.</p>
+</section>
+<section id="times" aria-labelledby="timesTitle">
+<p class="view-back"><a href="#dashboard">Back to dashboard</a></p>
+<article class="editorial">
+<h2 id="timesTitle" tabindex="-1">The Sacko Times</h2><p class="edition">Week 12 edition · AI-written league satire</p>
+<div class="edition-body"><h3>A tremendous win. Still ten losses.</h3>
+<p>Pasier’s Titans won 104.54–63.54 over Shedeur Stay Shedeur Go. A beautiful win. They’re still leading the Sacko race with ten losses. Can you believe it? High Chance of CTE lost to Good Nabers by 0.94 points. Very tough beat. Tyrantmob put up 67.14 in a loss to Jaboo’s Crew. Nine losses apiece. The Titans can hear them coming.</p>
+<p>Dark &amp; Stormy Daniels won with 76.80 points. Dr Andre NoDick won with 204.04. That’s a 127.24-point difference, folks. The standings gave them one win each. A very good deal for Daniels, who stays at eight losses.</p>
+<h3>Week 13 is going to be huge</h3>
+<p>Pasier’s Titans get roheeeeezy, High Chance of CTE draws Dr Andre NoDick, and tyrantmob faces Dicker? I brly know her! Five games left for everybody. A lot can happen in five games. If the bottom teams tie, they all get Sacko. Plenty to go around.</p></div>
+</article></section>
+<section id="share">
+<p class="kicker">For the league chat</p><h2>Send it to the league</h2>
+<div class="panel"><textarea id="summary" class="sharetext" readonly aria-label="WhatsApp summary" rows="8"></textarea>
+<button id="copy">Copy summary</button> <a id="wa" target="_blank" rel="noopener">Open WhatsApp</a>
+<p id="copyStatus" role="status" class="subtle"></p></div>
+</section>
+<section id="methods">
+<h2>How it’s calculated</h2>
+<p>All 14 teams play 17 games. Weeks 1–14 are the regular season and Weeks 15–17 are postseason. One loss per modeled game, with no median games. Any team tied for the most losses gets Sacko. Solo and shared are disjoint outcomes for each team. Future matchup ties are modeled as decisive results.</p>
+<p>The coin-flip model gives each side 50%. Performance uses season-to-date points per game, shrunk toward the league mean with four games of prior weight. A logistic curve converts the difference into a win chance using the pooled within-team score deviation, with a 12-point floor. When only one week is available, the floor supplies the scale. No injuries, live scores, or lineup projections enter the model. Trials sample games independently given the pairings. The current forecast uses 40,000 seeded trials per calculation and the stock market uses 15,000 per week per model.</p>
+<p>Mathematical scenarios enumerate both possible results of each remaining regular-season game, then check which postseason loss totals fit three weeks of seven losses. Each week’s seven losing teams can be paired with the seven winners in the unrestricted envelope. Impossible and clinched statuses come from this check. A simulation can miss rare outcomes. Zero hits and all hits are explicitly labeled in the odds display.</p>
+</section>
+</main><footer class="wrap">Source: Sleeper league export · Completed scores through Week 12 · Local snapshot</footer>
+<script>
+const DATA = {"teams": [{"name": "Dark & Stormy Daniels", "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204"}, {"name": "Dr Andre NoDick", "avatar": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e"}, {"name": "Pasier's Titans", "avatar": "https://sleepercdn.com/uploads/d49ee78cf6583e5475af3bb0453f9b93.jpg"}, {"name": "xXMilky69GOATXx", "avatar": "https://sleepercdn.com/avatars/thumbs/3dd5a49b6e8b46b474e36af0acaf7914"}, {"name": "K1Sauce", "avatar": "https://sleepercdn.com/avatars/thumbs/73ddfc73b6ca74af0e9e4c4e0a6896b6"}, {"name": "Boutte Lovers", "avatar": "https://sleepercdn.com/avatars/thumbs/048be21ef080a20fd55f4eece74dc089"}, {"name": "Shedeur Stay Shedeur Go", "avatar": "https://sleepercdn.com/uploads/a498d27739e963e49931b387e7bc9c8a.jpg"}, {"name": "Dicker? I brly know her!", "avatar": "https://sleepercdn.com/avatars/thumbs/e7af4deab0289b4f5505646424895246"}, {"name": "Jaboo’s Crew", "avatar": "https://sleepercdn.com/uploads/a0f239a71efc93a5ec0f2423944c3462.jpg"}, {"name": "roheeeeezy", "avatar": "https://sleepercdn.com/avatars/thumbs/15d7cf259bc30eab8f6120f45f652fb6"}, {"name": "The Hyrox Pants Shįtters", "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183"}, {"name": "High Chance of CTE", "avatar": "https://sleepercdn.com/uploads/6bce5ec42fcf8420cffb7788cd9335b5.jpg"}, {"name": "tyrantmob", "avatar": "https://sleepercdn.com/avatars/thumbs/d55d1f7075eda01948318de4af616075"}, {"name": "Good Nabers", "avatar": "https://sleepercdn.com/uploads/88b6ba8f7a16a7755c7ab7e0896487e1.jpg"}], "weeks": [[[0, 10, 125.46, 131.7], [1, 13, 134.9, 95.66], [2, 8, 104.36, 136.3], [3, 12, 116.8, 115.36], [4, 7, 141.4, 78.32], [5, 11, 143.16, 103.44], [6, 9, 83.76, 121.22]], [[0, 11, 116.24, 99.62], [1, 5, 151.16, 126.32], [2, 7, 96.5, 96.76], [3, 4, 141.88, 111.78], [6, 8, 84.58, 47.9], [9, 13, 100.42, 120.78], [10, 12, 102.06, 103.22]], [[0, 1, 91.54, 168.14], [2, 3, 97.34, 115.18], [4, 10, 104.9, 127.68], [5, 13, 104.48, 101.84], [6, 7, 107.18, 127.08], [8, 9, 102.0, 114.0], [11, 12, 113.44, 81.96]], [[0, 5, 134.18, 116.48], [1, 12, 139.58, 109.62], [2, 10, 97.48, 118.86], [3, 6, 91.22, 90.52], [4, 11, 76.78, 116.56], [7, 9, 99.32, 93.34], [8, 13, 113.5, 179.8]], [[0, 13, 109.66, 129.0], [1, 4, 153.84, 172.52], [2, 11, 84.72, 109.82], [3, 9, 108.56, 120.36], [5, 12, 127.96, 115.7], [6, 10, 102.1, 99.24], [7, 8, 121.1, 99.7]], [[0, 12, 104.72, 72.9], [1, 2, 96.22, 95.32], [3, 8, 103.66, 95.18], [4, 5, 92.98, 109.64], [6, 11, 108.26, 80.78], [7, 13, 85.0, 103.38], [9, 10, 106.06, 131.94]], [[0, 4, 78.42, 117.1], [1, 6, 120.32, 115.48], [2, 5, 74.8, 100.36], [3, 7, 114.92, 140.62], [8, 10, 115.36, 78.42], [9, 11, 119.64, 109.68], [12, 13, 97.0, 100.1]], [[0, 2, 74.78, 87.5], [1, 9, 99.7, 82.06], [3, 13, 103.76, 106.24], [4, 12, 112.68, 129.96], [5, 6, 124.92, 133.28], [7, 10, 101.2, 104.1], [8, 11, 151.4, 101.28]], [[0, 6, 73.34, 105.24], [1, 8, 125.8, 125.02], [2, 12, 97.24, 117.46], [3, 10, 124.58, 128.68], [4, 13, 106.42, 104.48], [5, 9, 99.26, 98.36], [7, 11, 88.98, 88.68]], [[0, 9, 79.46, 86.32], [1, 7, 140.02, 142.64], [2, 4, 123.98, 136.96], [3, 11, 135.66, 109.72], [5, 8, 87.1, 69.2], [6, 12, 123.82, 108.44], [10, 13, 132.18, 99.22]], [[0, 8, 91.86, 98.28], [1, 3, 161.9, 99.3], [2, 13, 84.4, 126.66], [4, 6, 83.82, 91.3], [5, 7, 102.24, 96.54], [9, 12, 101.28, 89.56], [10, 11, 113.04, 102.3]], [[0, 7, 76.8, 73.2], [1, 10, 204.04, 123.12], [2, 6, 104.54, 63.54], [3, 5, 144.66, 183.9], [4, 9, 127.1, 129.02], [8, 12, 113.62, 67.14], [11, 13, 86.32, 87.26]], [[0, 3], [1, 11], [2, 9], [4, 8], [5, 10], [6, 13], [7, 12]], [[0, 10], [1, 13], [2, 8], [3, 12], [4, 7], [5, 11], [6, 9]]]};
+const {teams, weeks} = DATA;
+const ids = teams.map((_, i) => i);
+const snapshots = [{loss: ids.map(() => 0), sum: ids.map(() => 0), squares: ids.map(() => 0)}];
+for (const week of weeks.slice(0,12)) {
+  const prev = snapshots.at(-1);
+  const next = Object.fromEntries(Object.entries(prev).map(([key, values]) => [key, [...values]]));
+  for (const [a,b,x,y] of week) {
+    next.loss[x < y ? a : b]++;
+    next.sum[a] += x; next.sum[b] += y;
+    next.squares[a] += x*x; next.squares[b] += y*y;
+  }
+  snapshots.push(next);
+}
+const current = snapshots[12];
+const regular = weeks.slice(12).flat();
+
+function random(seed) {
+  return () => {
+    seed ^= seed << 13; seed ^= seed >>> 17; seed ^= seed << 5;
+    return (seed >>> 0) / 4294967296;
+  };
+}
+function simulate(week, mode, schedule, trials) {
+  const rng = random(136519 + week * 311);
+  const {loss, sum, squares} = snapshots[week];
+  const sd = Math.max(12, Math.sqrt(sum.reduce((s,v,i) => s + squares[i] - v*v/week,0) / (14*Math.max(1,week-1))));
+  const probability = ids.map(a => ids.map(b => mode === 'coin' ? .5 :
+    1 / (1 + Math.exp(-1.65 * (sum[a]-sum[b]) / ((week+4)*Math.SQRT2*sd)))));
+  const future = weeks.slice(week).flat();
+  const postseason = schedule.map(pairs => {
+    const used = new Set(pairs.flat());
+    return {pairs, pool: ids.filter(i => !used.has(i))};
+  });
+  const any = new Uint32Array(14), solo = new Uint32Array(14);
+  const splits = ids.map(() => [new Uint32Array(14),new Uint32Array(14)]);
+  const denominators = ids.map(() => [0,0]);
+  const total = new Int16Array(14), results = new Uint8Array(14);
+  let tied=0;
+  for (let s=0;s<trials;s++) {
+    total.set(loss);
+    for (let g=0;g<future.length;g++) {
+      const [a,b]=future[g];
+      const side = rng() < probability[a][b] ? 0 : 1;
+      total[side === 0 ? b : a]++;
+      if (week===12) { results[g]=side; denominators[g][side]++; }
+    }
+    for (const {pairs,pool} of postseason) {
+      for (const [a,b] of pairs) total[rng()<probability[a][b] ? b : a]++;
+      const draw = [...pool];
+      for (let i=draw.length-1;i>0;i--) {
+        const j=Math.floor(rng()*(i+1));
+        [draw[i],draw[j]]=[draw[j],draw[i]];
+      }
+      for (let i=0;i<draw.length;i+=2) {
+        const a=draw[i], b=draw[i+1];
+        total[rng()<probability[a][b] ? b : a]++;
+      }
+    }
+    let max = -1, count = 0, last;
+    for (const i of ids) {
+      if (total[i] > max) { max=total[i]; count=0; }
+      if (total[i]===max) { count++; last=i; }
+    }
+    if (count===1) solo[last]++;
+    else tied++;
+    for (const i of ids) if (total[i]===max) {
+      any[i]++;
+      if (week===12) for (let g=0;g<14;g++) splits[g][results[g]][i]++;
+    }
+  }
+  return {any,solo,splits,denominators,tied,trials};
+}
+
+// Exact over the unrestricted schedule envelope. Every set of seven losing teams
+// in a postseason week can be paired with its complement.
+function scenarios() {
+  const table = ids.map(() => Array.from({length:6}, () => ({
+    possible:false, solo:false, miss:false, shareOrMiss:false
+  })));
+  for (let mask=0; mask<(1<<regular.length); mask++) {
+    const base=[...current.loss];
+    regular.forEach(([a,b],i) => base[(mask>>i)&1 ? a : b]++);
+    for (const i of ids) for (let extra=0;extra<=3;extra++) {
+      const finish=base[i]+extra;
+      const entry=table[i][finish-current.loss[i]];
+      let room=0, soloRoom=0, peak=0, highestBase=0;
+      for (const j of ids) if (j!==i) {
+        highestBase=Math.max(highestBase,base[j]);
+        peak=Math.max(peak,base[j]+3);
+        room+=Math.max(0,Math.min(3,finish-base[j]));
+        soloRoom+=Math.max(0,Math.min(3,finish-1-base[j]));
+      }
+      entry.possible ||= highestBase<=finish && room>=21-extra;
+      entry.solo ||= highestBase<finish && soloRoom>=21-extra;
+      entry.miss ||= peak>finish;
+      entry.shareOrMiss ||= peak>=finish;
+    }
+  }
+  return table;
+}
+
+const $ = id => document.getElementById(id);
+const esc = value => String(value).replace(/[&<>"']/g,c => ({
+  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+})[c]);
+const standings = [...ids].sort((a,b)=>current.loss[b]-current.loss[a] || teams[a].name.localeCompare(teams[b].name));
+const envelope = scenarios();
+const empty = [[],[],[]];
+let schedule = empty, result;
+const histories = {};
+const live = new Map();
+const percent = (hits,trials) => {
+  if (!hits) return '0 hits';
+  if (hits===trials) return 'All hits';
+  const value=100*hits/trials;
+  return value<.05 ? '<0.1%' : value>=99.95 ? '>99.9%' : value.toFixed(1)+'%';
+};
+const overall = entries => {
+  if (!entries.some(x=>x.possible)) return 'Safe';
+  if (entries.every(x=>!x.shareOrMiss)) return 'Clinched solo';
+  if (entries.every(x=>!x.miss)) return 'Clinched Sacko';
+  return 'In play';
+};
+const teamCell = i => {
+  const {name,avatar}=teams[i];
+  const picture=avatar.startsWith('https://sleepercdn.com/') ?
+    '<img src="'+esc(avatar)+'" alt="" loading="lazy" referrerpolicy="no-referrer">' : '';
+  return '<span class="team"><span class="avatar" aria-hidden="true"><span>'+esc(name[0])+'</span>'+picture+'</span>'+esc(name)+'</span>';
+};
+for (const id of ['scenarioTeam','marketTeam','rootTeam']) {
+  $(id).innerHTML=standings.map(i=>'<option value="'+i+'">'+esc(teams[i].name)+'</option>').join('');
+}
+$('marketTeam').insertAdjacentHTML('afterbegin','<option value="bottom" selected>Bottom four by current record</option>');
+$('rosters').textContent=ids.map(i=>(i+1)+' · '+teams[i].name).join('  /  ');
+for (const id of ['standings','panicCards']) {
+  $(id).addEventListener('error',event=>{
+    if (event.target instanceof HTMLImageElement) event.target.remove();
+  },true);
+}
+function renderPanic() {
+  const n=result.trials;
+  const ranked=[...standings].sort((a,b)=>result.any[b]-result.any[a]).slice(0,4);
+  $('panicModel').textContent=$('model').selectedOptions[0].textContent+' · Conditional estimates';
+  $('panicCards').innerHTML=ranked.map(i=>{
+    const hits=result.any[i];
+    const risk=100*hits/n;
+    const safe=overall(envelope[i])==='Safe';
+    const [emoji,label,color]=safe ? ['🛡️','Safe','#aadaac'] :
+      risk>=50 ? ['🚨🔥','Full meltdown','#ff9785'] :
+      risk>=25 ? ['🔥🔥','Red alert','#ffab6c'] :
+      risk>=10 ? ['⚠️😰','Sweating hard','#ffc66e'] :
+      ['👀','On watch','#f5d693'];
+    return '<li class="panic-card" style="--alarm:'+color+'"><span class="panic-tier"><span aria-hidden="true">'+emoji+
+      '</span> '+label+'</span>'+teamCell(i)+'<strong class="panic-value">'+esc(safe ? '0% exact' : percent(hits,n))+
+      '</strong><span class="panic-meter" aria-hidden="true"><span style="width:'+risk+'%"></span></span></li>';
+  }).join('');
+}
+function renderRace() {
+  const n=result.trials;
+  const rows=standings.map(i=>{
+    const l=current.loss[i], state=overall(envelope[i]), risk=result.any[i]/n*100;
+    const odds=hits=>esc(state==='Safe' ? '0% exact' : percent(hits,n));
+    const panic=state==='Safe' ? '0 exact' : risk===0 ? '0 hits' :
+      risk===100 ? 'All hits' : percent(result.any[i],n).replace('%','');
+    const inSpotlight=l>=current.loss[standings[3]];
+    const emoji=state==='Safe' ? '🛡️' : inSpotlight ? '🔥' : state.startsWith('Clinched') ? '🚨' : '👀';
+    return '<tr'+(inSpotlight?' class="danger-row"':'')+'><td>'+teamCell(i)+'</td><td class="num">'+(12-l)+'–'+l+'</td><td class="num">'+l+'–'+(l+5)+
+      '</td><td class="state '+(state==='Safe'?'safe':'')+'"><span class="status-pill"><span aria-hidden="true">'+emoji+
+      '</span> '+state+'</span></td><td class="num any-odds">'+odds(result.any[i])+
+      '</td><td class="num">'+odds(result.solo[i])+'</td><td class="num">'+odds(result.any[i]-result.solo[i])+
+      '</td><td class="heat">'+esc(panic)+'<i aria-hidden="true"><span style="width:'+risk+'%"></span></i></td></tr>';
+  }).join('');
+  $('standings').innerHTML='<table><thead><tr><th>Team</th><th class="num">Current W–L</th><th class="num">Possible losses<br>by Week 17</th><th>Sacko status</th><th class="num">Any Sacko</th><th class="num">Solo Sacko</th><th class="num">Shared Sacko</th><th>Panic / 100</th></tr></thead><tbody>'+rows+'</tbody></table>';
+}
+function renderScenarios() {
+  const i=Number($('scenarioTeam').value);
+  $('scenarioRows').innerHTML='<table><thead><tr><th>Losses at Week 17</th><th>Outcome at that loss total</th></tr></thead><tbody>'+
+    envelope[i].map((x,k)=>{
+      const status=!x.possible ? 'Safe' : !x.shareOrMiss ? 'Clinches solo Sacko' :
+        !x.miss ? (x.solo ? 'Clinches Sacko · could be solo or shared' : 'Clinches shared Sacko') :
+        x.solo ? 'Can take solo Sacko or escape' : 'Can only take shared Sacko or escape';
+      return '<tr><td>'+(current.loss[i]+k)+'</td><td>'+status+'</td></tr>';
+    }).join('')+'</tbody></table>';
+}
+function renderHistory() {
+  const mode=$('model').value;
+  const selection=$('marketTeam').value;
+  const selected=selection==='bottom' ? standings.slice(0,4) : [Number(selection)];
+  histories[mode] ??= Array.from({length:12},(_,k)=>simulate(k+1,mode,empty,15000));
+  const history=histories[mode];
+  const colors=['#ffc66e','#a8d8ff','#f3a6c6','#afe3a6'];
+  const dashes=['none','8 4','3 4','9 4 2 4'];
+  const x=k=>49+k*44, y=p=>193-p*1.65;
+  const grid=[0,25,50,75,100].map(p=>'<line x1="49" x2="533" y1="'+y(p)+'" y2="'+y(p)+'" stroke="#454139"/><text x="42" y="'+(y(p)+4)+'" text-anchor="end">'+p+'%</text>').join('');
+  const labels=history.map((_,k)=>'<text x="'+x(k)+'" y="217" text-anchor="middle">W'+(k+1)+'</text>').join('');
+  const lines=selected.map((i,index)=>{
+    const points=history.map((r,k)=>x(k)+','+y(r.any[i]/r.trials*100)).join(' ');
+    return '<polyline stroke-linejoin="round" stroke-linecap="round" points="'+points+'" fill="none" stroke="'+colors[index]+'" stroke-width="3" stroke-dasharray="'+dashes[index]+'"/><circle cx="'+x(history.length-1)+
+      '" cy="'+y(history.at(-1).any[i]/history.at(-1).trials*100)+'" r="4.5" fill="'+colors[index]+'" stroke="#231810" stroke-width="1.5"/>';
+  }).join('');
+  $('chart').innerHTML='<svg viewBox="0 0 557 230" role="img" aria-label="Any-Sacko odds by completed week for '+esc(selected.map(i=>teams[i].name).join(', '))+'. Values available in the table below." fill="#bbb6aa" font-size="13">'+grid+lines+labels+'</svg>';
+  $('chartLegend').innerHTML=selected.map((i,index)=>{
+    const last=history.at(-1), prior=history.at(-2);
+    const delta=100*(last.any[i]/last.trials-prior.any[i]/prior.trials);
+    const icon=delta>=.05 ? '📈' : delta<=-.05 ? '📉' : '➖';
+    const change=Math.abs(delta)<.05 ? 'Steady to 0.1 pp' : (delta>0?'+':'−')+Math.abs(delta).toFixed(1)+' pp';
+    return '<li><svg width="30" height="12" aria-hidden="true"><line x1="0" x2="30" y1="6" y2="6" stroke="'+colors[index]+
+      '" stroke-width="3" stroke-dasharray="'+dashes[index]+'"/></svg><span>'+esc(teams[i].name)+
+      '<strong class="market-stat">'+esc(percent(last.any[i],last.trials))+' in Week 12</strong><small class="market-delta"><span aria-hidden="true">'+
+      icon+'</span> '+change+' vs. Week 11</small></span></li>';
+  }).join('');
+  $('chartTable').innerHTML='<table class="history-table"><thead><tr><th>Any Sacko</th>'+history.map((_,k)=>'<th>W'+(k+1)+'</th>').join('')+
+    '</tr></thead><tbody>'+selected.map(i=>'<tr><th scope="row">'+esc(teams[i].name)+'</th>'+
+      history.map(r=>'<td>'+esc(percent(r.any[i],r.trials))+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+function renderRoot() {
+  const i=Number($('rootTeam').value), week=Number($('rootWeek').value), start=(week-13)*7;
+  const odds=percent(result.any[i],result.trials);
+  $('rootModel').textContent=$('model').selectedOptions[0].textContent+' · '+schedule.flat().length+' of 21 postseason matchups fixed';
+  $('rootNote').textContent=overall(envelope[i])==='Safe' ?
+    'Mathematically safe. Every game is neutral for your Sacko race.' :
+    'Your any-Sacko estimate is '+odds+'. Games are listed by impact, largest first.';
+  const games=regular.slice(start,start+7).map(([a,b],k)=>{
+    const g=start+k;
+    const [ta,tb]=result.denominators[g], [sa,sb]=result.splits[g];
+    return {a,b, pa:sa[i]/ta, pb:sb[i]/tb, diff:Math.abs(sa[i]/ta-sb[i]/tb)*100};
+  }).sort((a,b)=>b.diff-a.diff);
+  $('rootList').innerHTML=games.map(({a,b,pa,pb,diff})=>{
+    const call=diff<.5 ? 'No clear preference' : 'Root for '+teams[pa<pb ? a : b].name;
+    return '<li><div><b>'+esc(call)+'</b><br><small>'+esc(teams[a].name)+' vs. '+esc(teams[b].name)+
+      '</small></div><span class="impact">'+(diff===0 ? '0.0' : diff<.05 ? '&lt;0.1' : diff.toFixed(1))+' pp swing</span></li>';
+  }).join('');
+}
+function renderShare() {
+  const mode=$('model').selectedOptions[0].textContent;
+  const leaders=[...standings].sort((a,b)=>result.any[b]-result.any[a]).slice(0,3);
+  const count=schedule.flat().length;
+  const text='*The Olde Guard · Road to Sacko*\nWeek 12 final • Week 13 in progress. Tremendous drama.\n\n'+
+    'Most losses: '+standings.slice(0,3).map(i=>teams[i].name+' ('+current.loss[i]+')').join(', ')+
+    '\n\n*Any-Sacko odds · '+mode+'*\n'+leaders.map(i=>'• '+teams[i].name+' '+percent(result.any[i],result.trials)).join('\n')+
+    '\nLeague chance of a shared Sacko: '+percent(result.tied,result.trials)+
+    '\n\nFive games left per team. Most losses takes Sacko, including everyone tied. '+
+    (count===21?'Odds use 21 entered postseason pairings.': count?'Odds use '+count+' entered postseason pairings and randomly fill the remaining slots.':'Odds assume random postseason pairings. The custom postseason schedule is unresolved.')+
+    (/^https?:$/.test(location.protocol) && !['localhost','127.0.0.1','[::1]'].includes(location.hostname) ? '\n'+location.href.split('#')[0]:'');
+  $('summary').value=text;
+  $('wa').href='https://wa.me/?text='+encodeURIComponent(text);
+}
+function renderForecast() {
+  const mode=$('model').value;
+  const key=JSON.stringify([mode,schedule]);
+  if (!live.has(key)) {
+    if (live.size>=6) live.delete(live.keys().next().value);
+    live.set(key,simulate(12,mode,schedule,40000));
+  }
+  result=live.get(key);
+  renderPanic();
+  renderRace();
+  renderRoot();
+  renderShare();
+}
+function parseSchedule(input) {
+  const weeks=[[],[],[]], used=weeks.map(()=>new Set());
+  for (const [index,line] of input.split(/\r?\n/).entries()) {
+    if (!line.trim()) continue;
+    const match=/^(15|16|17)\s+(\d{1,2})\s+(\d{1,2})$/.exec(line.trim());
+    if (!match) throw new Error('Line '+(index+1)+' must use week and two roster IDs.');
+    const [w,a,b]=match.slice(1).map(Number).map((v,i)=>v-(i===0 ? 15 : 1));
+    if (a<0 || b<0 || a>=14 || b>=14 || a===b || used[w].has(a) || used[w].has(b)) {
+      throw new Error('Line '+(index+1)+' must use two distinct IDs from 1–14. Each team can play once per week.');
+    }
+    used[w].add(a); used[w].add(b); weeks[w].push([a,b]);
+  }
+  return weeks;
+}
+function applySchedule() {
+  try {
+    schedule=parseSchedule($('pairs').value);
+  } catch (error) {
+    $('scheduleStatus').textContent=error.message+' The previous schedule is still applied.';
+    return;
+  }
+  const count=schedule.flat().length;
+  $('scheduleStatus').textContent=count ? count+' of 21 games fixed. '+(21-count)+' randomly paired per trial.' :
+    'Default active. All postseason pairings are randomly sampled.';
+  renderForecast();
+}
+$('model').addEventListener('change',()=>{ renderForecast(); renderHistory(); });
+$('scenarioTeam').addEventListener('change',renderScenarios);
+$('marketTeam').addEventListener('change',renderHistory);
+$('rootTeam').addEventListener('change',renderRoot);
+$('rootWeek').addEventListener('change',renderRoot);
+$('apply').addEventListener('click',applySchedule);
+$('reset').addEventListener('click',()=>{ $('pairs').value=''; applySchedule(); });
+$('copy').addEventListener('click',async ()=>{
+  try {
+    await navigator.clipboard.writeText($('summary').value);
+    $('copyStatus').textContent='Copied.';
+  } catch {
+    $('summary').focus(); $('summary').select();
+    $('copyStatus').textContent=document.execCommand('copy') ? 'Copied.' : 'Summary selected. Use your device’s Copy command.';
+  }
+});
+const dashboardIds=['dashboard','panic','race','market','share','methods'];
+const viewTitles={rooting:'Rooting Guide',times:'The Sacko Times'};
+function showView() {
+  const hash=location.hash.slice(1);
+  const view=Object.hasOwn(viewTitles,hash) ? hash : 'dashboard';
+  const pageChanged=showView.current!==view;
+  for (const id of dashboardIds) $(id).hidden=view!=='dashboard';
+  for (const id of Object.keys(viewTitles)) $(id).hidden=view!==id;
+  for (const link of document.querySelectorAll('nav [data-view]')) {
+    if (link.dataset.view===view) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+  document.title=view==='dashboard' ? 'The Olde Guard: Road to Sacko' :
+    viewTitles[view]+' · Road to Sacko';
+  if (view!=='dashboard' && pageChanged) {
+    $(view==='rooting' ? 'rootTitle' : 'timesTitle').focus({preventScroll:true});
+    window.scrollTo(0,0);
+  } else if (pageChanged && hash) {
+    $(hash)?.scrollIntoView();
+  }
+  showView.current=view;
+}
+window.addEventListener('hashchange',showView);
+showView();
+renderScenarios();
+applySchedule();
+renderHistory();
+
+</script></body></html>
