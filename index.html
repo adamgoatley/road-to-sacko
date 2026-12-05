@@ -48,6 +48,49 @@ nav a[aria-current="page"]{color:var(--hot)}
 .meme-cards h2{font-size:clamp(1.25rem,2.8vw,2.08rem);line-height:1.05;color:#ffda9d;margin:0}
 .meme-aside{font-size:.7em}
 .meme-cards p{color:#e2cbb3;font-size:.95rem;margin:.65rem 0 0}
+
+.mobile-stat-label{display:none}
+@media(max-width:760px){
+  #standings{overflow:visible;border:0;border-radius:0}
+  #standings table,#standings tbody{display:block;background:transparent}
+  #standings thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  #standings tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:.65rem 0;padding:.75rem;background:var(--panel);border:1px solid var(--edge);border-radius:10px}
+  #standings tbody tr.danger-row{border-color:#84532d;border-left:3px solid #e69b57;background:#36231c}
+  #standings tbody tr td{padding:.45rem .3rem;border:0;background:transparent;position:static;text-align:left;white-space:normal;min-width:0;font-variant-numeric:tabular-nums}
+  #standings tbody tr.danger-row td{background:transparent}
+  #standings tbody tr.danger-row td:first-child{box-shadow:none}
+  #standings .cell-team{grid-area:1/1/2/3}
+  #standings .team{min-width:0;align-items:center;font-size:1.05rem;line-height:1.25}
+  #standings .state{grid-area:1/3/2/4;justify-self:end;align-self:center;text-align:right;font-size:.85rem}
+  #standings .status-pill{white-space:normal}
+  #standings .cell-record,#standings .cell-losses,#standings .any-odds{border-top:1px solid #584235;padding-top:.65rem;margin-top:.3rem}
+  #standings .any-odds{font-size:1.25rem;color:#ffd38c}
+  #standings .heat i{width:100%;max-width:70px}
+  #standings .mobile-stat-label{display:block;color:var(--muted);font-size:.875rem;line-height:1.3;font-weight:550;margin-bottom:.18rem}
+}
+
+.standings-view,.compare-status,.compare-bar{display:none}
+@media(max-width:760px){
+  .standings-view{display:inline-block;margin:0 0 .7rem}
+  #standings:not(.show-cards){overflow:hidden;border:1px solid var(--edge);border-top:3px solid #e8a950;border-radius:9px}
+  #standings:not(.show-cards) table{display:table;table-layout:fixed}
+  #standings:not(.show-cards) tbody{display:table-row-group}
+  #standings:not(.show-cards) thead{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
+  #standings:not(.show-cards) tbody tr{display:table-row}
+  #standings:not(.show-cards) th,#standings:not(.show-cards) td{display:none}
+  #standings:not(.show-cards) :is(th,td):is(:nth-child(1),:nth-child(2),:nth-child(5)){display:table-cell;position:static;padding:.6rem .4rem;border:0;border-bottom:1px solid var(--edge);vertical-align:middle}
+  #standings:not(.show-cards) :is(th,td):first-child{width:53%;padding-left:.6rem;background:transparent}
+  #standings:not(.show-cards) :is(th,td):nth-child(2){width:18%;text-align:center}
+  #standings:not(.show-cards) :is(th,td):nth-child(5){width:29%;text-align:right;padding-right:.6rem}
+  #standings:not(.show-cards) th{font-size:.8rem;white-space:normal}
+  #standings:not(.show-cards) .team{font-size:.9rem;gap:.4rem}
+  #standings:not(.show-cards) .avatar{width:23px;height:23px}
+  #standings:not(.show-cards) .compare-status{display:block;margin:.12rem 0 0 27px;font-size:.75rem}
+  #standings:not(.show-cards) .mobile-stat-label{display:none}
+  #standings:not(.show-cards) .any-odds{font-size:.95rem;white-space:nowrap}
+  #standings:not(.show-cards) .compare-bar{display:block;height:4px;border-radius:9px;background:#4b3828;overflow:hidden;margin-top:.3rem}
+  #standings:not(.show-cards) .compare-bar span{display:block;height:100%;background:linear-gradient(90deg,#e18c4e,#ffc66e)}
+}
 </style></head>
 <body>
 <nav aria-label="Sections"><div class="wrap"><a href="#dashboard" class="brand" data-view="dashboard">THE OLDE GUARD</a><a href="#panic">Panic</a><a href="#race">Race</a><a href="#market">Stock market</a><a href="#rooting" data-view="rooting">Rooting guide</a><a href="#times" data-view="times">The Sacko Times</a><a href="#share">Share</a></div></nav>
@@ -73,8 +116,9 @@ nav a[aria-current="page"]{color:var(--hot)}
 <p class="kicker"><span aria-hidden="true">🚨</span> The race for last</p><h2>Standings &amp; Sacko odds <span aria-hidden="true">💥</span></h2>
 <p class="muted">Week 13 is in progress. All 14 regular-season fixtures in Weeks 13–14 are modeled as undecided. Postseason odds are conditional on the schedule model below.</p>
 <div class="controls"><label for="model">Win model</label><select id="model"><option value="perf">Performance-adjusted</option><option value="coin">Coin flip</option></select></div>
+<button id="standingsView" class="standings-view" type="button" aria-controls="standings" aria-pressed="false">Show team cards</button>
 <div class="scroll" id="standings" tabindex="0" role="region" aria-label="Scrollable Sacko standings"></div>
-<p class="subtle muted">Sorted by current losses, then team name. “Possible losses by Week 17” is the range of total losses you could finish with. “Safe” means mathematical safety from Sacko. Scroll the table for solo and shared odds and the Panic Index. Panic measures who has the most Sacko risk today, on a 0–100 scale using the selected model’s any-Sacko probability. Shared probabilities can sum above 100% across teams.</p>
+<p class="subtle muted">Sorted by current losses, then team name. “Possible losses by Week 17” is the range of total losses you could finish with. “Safe” means mathematical safety from Sacko. Panic measures who has the most Sacko risk today, on a 0–100 scale using the selected model’s any-Sacko probability. Shared probabilities can sum above 100% across teams.</p>
 <details><summary>Safety and clinching scenarios by Week 17 loss total</summary>
 <p class="muted">The bounds hold across all schedules consistent with the two regular-season fixture slates and three postseason games per team, allowing any postseason opponent. Entering custom games changes the simulation. These broader guarantees still hold.</p>
 <div class="controls"><label for="scenarioTeam">Team</label><select id="scenarioTeam"></select></div><div id="scenarioRows" class="scroll"></div>
@@ -290,13 +334,19 @@ function renderRace() {
       risk===100 ? 'All hits' : percent(result.any[i],n).replace('%','');
     const inSpotlight=l>=current.loss[standings[3]];
     const emoji=state==='Safe' ? '🛡️' : inSpotlight ? '🔥' : state.startsWith('Clinched') ? '🚨' : '👀';
-    return '<tr'+(inSpotlight?' class="danger-row"':'')+'><td>'+teamCell(i)+'</td><td class="num">'+(12-l)+'–'+l+'</td><td class="num">'+l+'–'+(l+5)+
-      '</td><td class="state '+(state==='Safe'?'safe':'')+'"><span class="status-pill"><span aria-hidden="true">'+emoji+
-      '</span> '+state+'</span></td><td class="num any-odds">'+odds(result.any[i])+
-      '</td><td class="num">'+odds(result.solo[i])+'</td><td class="num">'+odds(result.any[i]-result.solo[i])+
-      '</td><td class="heat">'+esc(panic)+'<i aria-hidden="true"><span style="width:'+risk+'%"></span></i></td></tr>';
+    const stat=(label,value,classes)=>'<td role="cell" class="'+classes+'"><span class="mobile-stat-label" aria-hidden="true">'+label+'</span>'+value+'</td>';
+    return '<tr role="row"'+(inSpotlight?' class="danger-row"':'')+'><td role="cell" class="cell-team">'+teamCell(i)+'<small class="compare-status"><span aria-hidden="true">'+emoji+
+      '</span> '+state+'</small></td>'+
+      stat('Record', (12-l)+'–'+l, 'num cell-record')+
+      stat('Final losses', l+'–'+(l+5), 'num cell-losses')+
+      '<td role="cell" class="state '+(state==='Safe'?'safe':'')+'"><span class="status-pill"><span aria-hidden="true">'+emoji+
+      '</span> '+state+'</span></td>'+
+      stat('Any Sacko',odds(result.any[i])+'<span class="compare-bar" aria-hidden="true"><span style="width:'+risk+'%"></span></span>','num any-odds')+
+      stat('Solo Sacko',odds(result.solo[i]),'num')+
+      stat('Shared Sacko',odds(result.any[i]-result.solo[i]),'num')+
+      stat('Panic / 100',esc(panic)+'<i aria-hidden="true"><span style="width:'+risk+'%"></span></i>','heat');
   }).join('');
-  $('standings').innerHTML='<table><thead><tr><th>Team</th><th class="num">Current W–L</th><th class="num">Possible losses<br>by Week 17</th><th>Sacko status</th><th class="num">Any Sacko</th><th class="num">Solo Sacko</th><th class="num">Shared Sacko</th><th>Panic / 100</th></tr></thead><tbody>'+rows+'</tbody></table>';
+  $('standings').innerHTML='<table role="table" aria-label="Standings and Sacko odds"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Team</th><th role="columnheader" scope="col" class="num">Current W–L</th><th role="columnheader" scope="col" class="num">Possible losses<br>by Week 17</th><th role="columnheader" scope="col">Sacko status</th><th role="columnheader" scope="col" class="num">Any Sacko</th><th role="columnheader" scope="col" class="num">Solo Sacko</th><th role="columnheader" scope="col" class="num">Shared Sacko</th><th role="columnheader" scope="col">Panic / 100</th></tr></thead><tbody role="rowgroup">'+rows+'</tbody></table>';
 }
 function renderScenarios() {
   const i=Number($('scenarioTeam').value);
@@ -410,6 +460,11 @@ function applySchedule() {
     'Default active. All postseason pairings are randomly sampled.';
   renderForecast();
 }
+$('standingsView').addEventListener('click',()=>{
+  const cards=$('standings').classList.toggle('show-cards');
+  $('standingsView').setAttribute('aria-pressed',String(cards));
+  $('standingsView').textContent=cards ? 'Show comparison' : 'Show team cards';
+});
 $('model').addEventListener('change',()=>{ renderForecast(); renderHistory(); });
 $('scenarioTeam').addEventListener('change',renderScenarios);
 $('marketTeam').addEventListener('change',renderHistory);
