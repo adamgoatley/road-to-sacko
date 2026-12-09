@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Olde Guard: Road to Sacko</title>
-<meta name="description" content="The Olde Guard's race for the most losses. Week 12 standings, Sacko odds, and the Week 13 rooting guide.">
+<meta name="description" content="The Olde Guard's race for the most losses. Week 13 standings, Sacko odds, and the Week 14 rooting guide.">
 <meta property="og:title" content="The Olde Guard: Road to Sacko">
-<meta property="og:description" content="Week 12 standings, conditional Sacko odds, the rooting guide, and The Sacko Times.">
+<meta property="og:description" content="Week 13 standings, conditional Sacko odds, the rooting guide, and The Sacko Times.">
 <meta name="theme-color" content="#141412">
 <style>
 :root{color-scheme:dark;--bg:#141412;--panel:#1d1d19;--edge:#383831;--ink:#f6f2e9;--muted:#bbb6aa;--hot:#ffc66e;--green:#aadaac;font:16px/1.5 system-ui,sans-serif}
@@ -91,17 +91,18 @@ nav a[aria-current="page"]{color:var(--hot)}
   #standings:not(.show-cards) .compare-bar{display:block;height:4px;border-radius:9px;background:#4b3828;overflow:hidden;margin-top:.3rem}
   #standings:not(.show-cards) .compare-bar span{display:block;height:100%;background:linear-gradient(90deg,#e18c4e,#ffc66e)}
 }
+.panic-rank{display:inline-block;margin-right:.22rem;color:#fff1da;font-variant-numeric:tabular-nums}
 </style></head>
 <body>
 <nav aria-label="Sections"><div class="wrap"><a href="#dashboard" class="brand" data-view="dashboard">THE OLDE GUARD</a><a href="#panic">Panic</a><a href="#race">Race</a><a href="#market">Stock market</a><a href="#rooting" data-view="rooting">Rooting guide</a><a href="#times" data-view="times">The Sacko Times</a><a href="#share">Share</a></div></nav>
 <header id="dashboard"><div class="wrap">
-<p class="kicker">2026 season · Through Week 12</p>
+<p class="kicker">2026 season · Through Week 13</p>
 <h1>Road to <span>Sacko</span></h1>
 <p class="intro">Folks, the Sacko race is heating up. Tremendous drama. Most losses takes it, and if there’s a tie, everybody tied gets one. Every game through Week 17 counts.</p>
-<div class="cards meme-cards" aria-label="Week 12 league jokes">
-<article class="card"><span class="meme-emoji" aria-hidden="true">🏆🗑️</span><h2>Won the game.<br>Still winning Sacko.</h2><p>Pasier’s Titans won by 41 and still lead the league with 10 losses. Tremendous efficiency.</p></article>
-<article class="card"><span class="meme-emoji" aria-hidden="true">🧾🔍</span><h2>STOP THE COUNT<br><span class="meme-aside">(0.94 points ago)</span></h2><p>High Chance of CTE lost to Good Nabers by 0.94. The recount has been referred to the group chat.</p></article>
-<article class="card"><span class="meme-emoji" aria-hidden="true">☠️📈</span><h2>204.04 points.<br>One win.</h2><p>Dr Andre NoDick scored 127.24 more than Dark &amp; Stormy Daniels. Sleeper gave them the same receipt.</p></article>
+<div class="cards meme-cards" aria-label="Week 13 league jokes">
+<article class="card"><span class="meme-emoji" aria-hidden="true">🚂🚨</span><h2>Still on track<br>for Sacko.</h2><p>Pasier’s Titans won by 2.38 and still have 10 losses. The Sacko Express has made a brief stop.</p></article>
+<article class="card"><span class="meme-emoji" aria-hidden="true">🪑🪑</span><h2>Make room<br>at the bottom.</h2><p>High Chance of CTE lost by 10.50 to Dr Andre NoDick and pulled even with the Titans. Ten losses each. A tie buys everybody a seat.</p></article>
+<article class="card"><span class="meme-emoji" aria-hidden="true">📉🫠</span><h2>Fifty-three points.<br>Folks, we counted.</h2><p>Dark &amp; Stormy Daniels scored 53.00. xXMilky69GOATXx had 122.52. The scoreboard was very clear about it.</p></article>
 </div>
 </div></header>
 <main>
@@ -109,16 +110,16 @@ nav a[aria-current="page"]{color:var(--hot)}
 <p class="kicker"><span aria-hidden="true">🚨🚨</span> Sacko alert</p>
 <h2 id="panicTitle">Panic Index <span aria-hidden="true">🔥</span></h2>
 <div class="panic-meta"><p>These teams are getting very nervous, folks.</p><p id="panicModel" class="muted"></p></div>
-<ol id="panicCards" class="panic-grid" aria-label="Four highest Sacko risks"></ol>
-<p class="subtle muted">The four highest chances of taking any Sacko, solo or shared. Each bar runs from 0% to 100%. <a href="#model">Change the win model</a>.</p>
+<ol id="panicCards" class="panic-grid" aria-label="Four teams ranked by Sacko risk, highest first"></ol>
+<p class="subtle muted">Ranked by chance of taking any Sacko, highest first. Each bar runs from 0% to 100%. <a href="#model">Change the win model</a>.</p>
 </section>
 <section id="race">
 <p class="kicker"><span aria-hidden="true">🚨</span> The race for last</p><h2>Standings &amp; Sacko odds <span aria-hidden="true">💥</span></h2>
-<p class="muted">Week 13 is in progress. All 14 regular-season fixtures in Weeks 13–14 are modeled as undecided. Postseason odds are conditional on the schedule model below.</p>
+<p class="muted">Week 13 is final. All seven Week 14 regular-season matchups are modeled as undecided. Postseason odds are conditional on the schedule model below.</p>
 <div class="controls"><label for="model">Win model</label><select id="model"><option value="perf">Performance-adjusted</option><option value="coin">Coin flip</option></select></div>
 <button id="standingsView" class="standings-view" type="button" aria-controls="standings" aria-pressed="false">Show team cards</button>
 <div class="scroll" id="standings" tabindex="0" role="region" aria-label="Scrollable Sacko standings"></div>
-<p class="subtle muted">Sorted by current losses, then team name. “Possible losses by Week 17” is the range of total losses you could finish with. “Safe” means mathematical safety from Sacko. Panic measures who has the most Sacko risk today, on a 0–100 scale using the selected model’s any-Sacko probability. Shared probabilities can sum above 100% across teams.</p>
+<p class="subtle muted">Sorted by Any Sacko odds, highest first. Ties are ordered by current losses, then team name. “Possible losses by Week 17” is the range of total losses you could finish with. “Safe” means mathematical safety from Sacko. Panic measures who has the most Sacko risk today, on a 0–100 scale using the selected model’s any-Sacko probability. Shared probabilities can sum above 100% across teams.</p>
 <details><summary>Safety and clinching scenarios by Week 17 loss total</summary>
 <p class="muted">The bounds hold across all schedules consistent with the two regular-season fixture slates and three postseason games per team, allowing any postseason opponent. Entering custom games changes the simulation. These broader guarantees still hold.</p>
 <div class="controls"><label for="scenarioTeam">Team</label><select id="scenarioTeam"></select></div><div id="scenarioRows" class="scroll"></div>
@@ -135,23 +136,23 @@ nav a[aria-current="page"]{color:var(--hot)}
 <section id="market">
 <p class="kicker"><span aria-hidden="true">🔔</span> Stock market</p><h2>Big moves in the Sacko market <span aria-hidden="true">📈</span></h2>
 <div class="panel market-panel"><div class="controls"><label for="marketTeam">Teams to show</label><select id="marketTeam"></select></div><div id="chart" class="chart"></div><ul id="chartLegend" class="chart-legend" aria-label="Chart legend"></ul><details><summary>View weekly odds as a table</summary><div class="scroll" id="chartTable" tabindex="0" role="region" aria-label="Weekly odds"></div></details></div>
-<p class="subtle muted">As-of snapshots after Weeks 1–12. Each point uses only scores completed by that week, preannounced regular-season pairings, and the original random-pairing postseason model. Custom fixtures apply only to the current forecast.</p>
+<p class="subtle muted">As-of snapshots after Weeks 1–13. Each point uses only scores completed by that week, preannounced regular-season pairings, and the original random-pairing postseason model. Custom fixtures apply only to the current forecast.</p>
 </section>
 <section id="rooting" aria-labelledby="rootTitle">
 <p class="view-back"><a href="#dashboard">Back to dashboard</a></p>
 <p class="kicker">Rooting guide</p><h2 id="rootTitle" tabindex="-1">Who are we rooting for, folks?</h2>
-<div class="panel"><div class="controls"><label for="rootTeam">Your team</label><select id="rootTeam"></select><label for="rootWeek">Week</label><select id="rootWeek"><option>13</option><option>14</option></select></div><p id="rootModel" class="subtle muted"></p><p id="rootNote" class="muted"></p><ol class="root" id="rootList"></ol></div>
+<div class="panel"><div class="controls"><label for="rootTeam">Your team</label><select id="rootTeam"></select><label for="rootWeek">Week</label><select id="rootWeek"><option>14</option></select></div><p id="rootModel" class="subtle muted"></p><p id="rootNote" class="muted"></p><ol class="root" id="rootList"></ol></div>
 <p class="subtle muted">Each swing is the difference between your Sacko odds if one side wins and if the other side wins, using the selected model and schedule. The other games remain undecided. Small swings can reflect sampling noise.</p>
 </section>
 <section id="times" aria-labelledby="timesTitle">
 <p class="view-back"><a href="#dashboard">Back to dashboard</a></p>
 <article class="editorial">
-<h2 id="timesTitle" tabindex="-1">The Sacko Times</h2><p class="edition">Week 12 edition · AI-written league satire</p>
-<div class="edition-body"><h3>A tremendous win. Still ten losses.</h3>
-<p>Pasier’s Titans won 104.54–63.54 over Shedeur Stay Shedeur Go. A beautiful win. They’re still leading the Sacko race with ten losses. Can you believe it? High Chance of CTE lost to Good Nabers by 0.94 points. Very tough beat. Tyrantmob put up 67.14 in a loss to Jaboo’s Crew. Nine losses apiece. The Titans can hear them coming.</p>
-<p>Dark &amp; Stormy Daniels won with 76.80 points. Dr Andre NoDick won with 204.04. That’s a 127.24-point difference, folks. The standings gave them one win each. A very good deal for Daniels, who stays at eight losses.</p>
-<h3>Week 13 is going to be huge</h3>
-<p>Pasier’s Titans get roheeeeezy, High Chance of CTE draws Dr Andre NoDick, and tyrantmob faces Dicker? I brly know her! Five games left for everybody. A lot can happen in five games. If the bottom teams tie, they all get Sacko. Plenty to go around.</p></div>
+<h2 id="timesTitle" tabindex="-1">The Sacko Times</h2><p class="edition">Week 13 edition · AI-written league satire</p>
+<div class="edition-body"><h3>Ten losses. Two tenants. Rent is due.</h3>
+<p>Pasier’s Titans beat roheeeeezy 71.18–68.80. An absolutely tremendous 2.38 points. It kept the Titans at ten losses while High Chance of CTE fell 113.02–102.52 to Dr Andre NoDick and joined them at the bottom.</p>
+<p>Dark &amp; Stormy Daniels put up 53.00 in a loss to xXMilky69GOATXx and now has nine losses. Tyrantmob also has nine after beating Dicker? I brly know her! 102.58–79.30. Same loss total. Very different Monday.</p>
+<h3>Week 14 is going to be huge</h3>
+<p>The Titans get Jaboo’s Crew. High Chance of CTE draws Boutte Lovers. Four games remain for every team, and anybody tied for the most losses gets Sacko. The league can print multiple certificates. Beautiful system.</p></div>
 </article></section>
 <section id="share">
 <p class="kicker">For the league chat</p><h2>Send it to the league</h2>
@@ -165,13 +166,15 @@ nav a[aria-current="page"]{color:var(--hot)}
 <p>The coin-flip model gives each side 50%. Performance uses season-to-date points per game, shrunk toward the league mean with four games of prior weight. A logistic curve converts the difference into a win chance using the pooled within-team score deviation, with a 12-point floor. When only one week is available, the floor supplies the scale. No injuries, live scores, or lineup projections enter the model. Trials sample games independently given the pairings. The current forecast uses 40,000 seeded trials per calculation and the stock market uses 15,000 per week per model.</p>
 <p>Mathematical scenarios enumerate both possible results of each remaining regular-season game, then check which postseason loss totals fit three weeks of seven losses. Each week’s seven losing teams can be paired with the seven winners in the unrestricted envelope. Impossible and clinched statuses come from this check. A simulation can miss rare outcomes. Zero hits and all hits are explicitly labeled in the odds display.</p>
 </section>
-</main><footer class="wrap">Source: Sleeper league export · Completed scores through Week 12 · Local snapshot</footer>
+</main><footer class="wrap">Source: Sleeper export and Week 13 matchup results · Completed scores through Week 13 · Local snapshot</footer>
 <script>
-const DATA = {"teams": [{"name": "Dark & Stormy Daniels", "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204"}, {"name": "Dr Andre NoDick", "avatar": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e"}, {"name": "Pasier's Titans", "avatar": "https://sleepercdn.com/uploads/d49ee78cf6583e5475af3bb0453f9b93.jpg"}, {"name": "xXMilky69GOATXx", "avatar": "https://sleepercdn.com/avatars/thumbs/3dd5a49b6e8b46b474e36af0acaf7914"}, {"name": "K1Sauce", "avatar": "https://sleepercdn.com/avatars/thumbs/73ddfc73b6ca74af0e9e4c4e0a6896b6"}, {"name": "Boutte Lovers", "avatar": "https://sleepercdn.com/avatars/thumbs/048be21ef080a20fd55f4eece74dc089"}, {"name": "Shedeur Stay Shedeur Go", "avatar": "https://sleepercdn.com/uploads/a498d27739e963e49931b387e7bc9c8a.jpg"}, {"name": "Dicker? I brly know her!", "avatar": "https://sleepercdn.com/avatars/thumbs/e7af4deab0289b4f5505646424895246"}, {"name": "Jaboo’s Crew", "avatar": "https://sleepercdn.com/uploads/a0f239a71efc93a5ec0f2423944c3462.jpg"}, {"name": "roheeeeezy", "avatar": "https://sleepercdn.com/avatars/thumbs/15d7cf259bc30eab8f6120f45f652fb6"}, {"name": "The Hyrox Pants Shįtters", "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183"}, {"name": "High Chance of CTE", "avatar": "https://sleepercdn.com/uploads/6bce5ec42fcf8420cffb7788cd9335b5.jpg"}, {"name": "tyrantmob", "avatar": "https://sleepercdn.com/avatars/thumbs/d55d1f7075eda01948318de4af616075"}, {"name": "Good Nabers", "avatar": "https://sleepercdn.com/uploads/88b6ba8f7a16a7755c7ab7e0896487e1.jpg"}], "weeks": [[[0, 10, 125.46, 131.7], [1, 13, 134.9, 95.66], [2, 8, 104.36, 136.3], [3, 12, 116.8, 115.36], [4, 7, 141.4, 78.32], [5, 11, 143.16, 103.44], [6, 9, 83.76, 121.22]], [[0, 11, 116.24, 99.62], [1, 5, 151.16, 126.32], [2, 7, 96.5, 96.76], [3, 4, 141.88, 111.78], [6, 8, 84.58, 47.9], [9, 13, 100.42, 120.78], [10, 12, 102.06, 103.22]], [[0, 1, 91.54, 168.14], [2, 3, 97.34, 115.18], [4, 10, 104.9, 127.68], [5, 13, 104.48, 101.84], [6, 7, 107.18, 127.08], [8, 9, 102.0, 114.0], [11, 12, 113.44, 81.96]], [[0, 5, 134.18, 116.48], [1, 12, 139.58, 109.62], [2, 10, 97.48, 118.86], [3, 6, 91.22, 90.52], [4, 11, 76.78, 116.56], [7, 9, 99.32, 93.34], [8, 13, 113.5, 179.8]], [[0, 13, 109.66, 129.0], [1, 4, 153.84, 172.52], [2, 11, 84.72, 109.82], [3, 9, 108.56, 120.36], [5, 12, 127.96, 115.7], [6, 10, 102.1, 99.24], [7, 8, 121.1, 99.7]], [[0, 12, 104.72, 72.9], [1, 2, 96.22, 95.32], [3, 8, 103.66, 95.18], [4, 5, 92.98, 109.64], [6, 11, 108.26, 80.78], [7, 13, 85.0, 103.38], [9, 10, 106.06, 131.94]], [[0, 4, 78.42, 117.1], [1, 6, 120.32, 115.48], [2, 5, 74.8, 100.36], [3, 7, 114.92, 140.62], [8, 10, 115.36, 78.42], [9, 11, 119.64, 109.68], [12, 13, 97.0, 100.1]], [[0, 2, 74.78, 87.5], [1, 9, 99.7, 82.06], [3, 13, 103.76, 106.24], [4, 12, 112.68, 129.96], [5, 6, 124.92, 133.28], [7, 10, 101.2, 104.1], [8, 11, 151.4, 101.28]], [[0, 6, 73.34, 105.24], [1, 8, 125.8, 125.02], [2, 12, 97.24, 117.46], [3, 10, 124.58, 128.68], [4, 13, 106.42, 104.48], [5, 9, 99.26, 98.36], [7, 11, 88.98, 88.68]], [[0, 9, 79.46, 86.32], [1, 7, 140.02, 142.64], [2, 4, 123.98, 136.96], [3, 11, 135.66, 109.72], [5, 8, 87.1, 69.2], [6, 12, 123.82, 108.44], [10, 13, 132.18, 99.22]], [[0, 8, 91.86, 98.28], [1, 3, 161.9, 99.3], [2, 13, 84.4, 126.66], [4, 6, 83.82, 91.3], [5, 7, 102.24, 96.54], [9, 12, 101.28, 89.56], [10, 11, 113.04, 102.3]], [[0, 7, 76.8, 73.2], [1, 10, 204.04, 123.12], [2, 6, 104.54, 63.54], [3, 5, 144.66, 183.9], [4, 9, 127.1, 129.02], [8, 12, 113.62, 67.14], [11, 13, 86.32, 87.26]], [[0, 3], [1, 11], [2, 9], [4, 8], [5, 10], [6, 13], [7, 12]], [[0, 10], [1, 13], [2, 8], [3, 12], [4, 7], [5, 11], [6, 9]]]};
+const DATA = {"teams": [{"name": "Dark & Stormy Daniels", "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204"}, {"name": "Dr Andre NoDick", "avatar": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e"}, {"name": "Pasier's Titans", "avatar": "https://sleepercdn.com/uploads/d49ee78cf6583e5475af3bb0453f9b93.jpg"}, {"name": "xXMilky69GOATXx", "avatar": "https://sleepercdn.com/avatars/thumbs/3dd5a49b6e8b46b474e36af0acaf7914"}, {"name": "K1Sauce", "avatar": "https://sleepercdn.com/avatars/thumbs/73ddfc73b6ca74af0e9e4c4e0a6896b6"}, {"name": "Boutte Lovers", "avatar": "https://sleepercdn.com/avatars/thumbs/048be21ef080a20fd55f4eece74dc089"}, {"name": "Shedeur Stay Shedeur Go", "avatar": "https://sleepercdn.com/uploads/a498d27739e963e49931b387e7bc9c8a.jpg"}, {"name": "Dicker? I brly know her!", "avatar": "https://sleepercdn.com/avatars/thumbs/e7af4deab0289b4f5505646424895246"}, {"name": "Jaboo’s Crew", "avatar": "https://sleepercdn.com/uploads/a0f239a71efc93a5ec0f2423944c3462.jpg"}, {"name": "roheeeeezy", "avatar": "https://sleepercdn.com/avatars/thumbs/15d7cf259bc30eab8f6120f45f652fb6"}, {"name": "The Hyrox Pants Shįtters", "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183"}, {"name": "High Chance of CTE", "avatar": "https://sleepercdn.com/uploads/6bce5ec42fcf8420cffb7788cd9335b5.jpg"}, {"name": "tyrantmob", "avatar": "https://sleepercdn.com/avatars/thumbs/d55d1f7075eda01948318de4af616075"}, {"name": "Good Nabers", "avatar": "https://sleepercdn.com/uploads/88b6ba8f7a16a7755c7ab7e0896487e1.jpg"}], "weeks": [[[0, 10, 125.46, 131.7], [1, 13, 134.9, 95.66], [2, 8, 104.36, 136.3], [3, 12, 116.8, 115.36], [4, 7, 141.4, 78.32], [5, 11, 143.16, 103.44], [6, 9, 83.76, 121.22]], [[0, 11, 116.24, 99.62], [1, 5, 151.16, 126.32], [2, 7, 96.5, 96.76], [3, 4, 141.88, 111.78], [6, 8, 84.58, 47.9], [9, 13, 100.42, 120.78], [10, 12, 102.06, 103.22]], [[0, 1, 91.54, 168.14], [2, 3, 97.34, 115.18], [4, 10, 104.9, 127.68], [5, 13, 104.48, 101.84], [6, 7, 107.18, 127.08], [8, 9, 102.0, 114.0], [11, 12, 113.44, 81.96]], [[0, 5, 134.18, 116.48], [1, 12, 139.58, 109.62], [2, 10, 97.48, 118.86], [3, 6, 91.22, 90.52], [4, 11, 76.78, 116.56], [7, 9, 99.32, 93.34], [8, 13, 113.5, 179.8]], [[0, 13, 109.66, 129.0], [1, 4, 153.84, 172.52], [2, 11, 84.72, 109.82], [3, 9, 108.56, 120.36], [5, 12, 127.96, 115.7], [6, 10, 102.1, 99.24], [7, 8, 121.1, 99.7]], [[0, 12, 104.72, 72.9], [1, 2, 96.22, 95.32], [3, 8, 103.66, 95.18], [4, 5, 92.98, 109.64], [6, 11, 108.26, 80.78], [7, 13, 85.0, 103.38], [9, 10, 106.06, 131.94]], [[0, 4, 78.42, 117.1], [1, 6, 120.32, 115.48], [2, 5, 74.8, 100.36], [3, 7, 114.92, 140.62], [8, 10, 115.36, 78.42], [9, 11, 119.64, 109.68], [12, 13, 97.0, 100.1]], [[0, 2, 74.78, 87.5], [1, 9, 99.7, 82.06], [3, 13, 103.76, 106.24], [4, 12, 112.68, 129.96], [5, 6, 124.92, 133.28], [7, 10, 101.2, 104.1], [8, 11, 151.4, 101.28]], [[0, 6, 73.34, 105.24], [1, 8, 125.8, 125.02], [2, 12, 97.24, 117.46], [3, 10, 124.58, 128.68], [4, 13, 106.42, 104.48], [5, 9, 99.26, 98.36], [7, 11, 88.98, 88.68]], [[0, 9, 79.46, 86.32], [1, 7, 140.02, 142.64], [2, 4, 123.98, 136.96], [3, 11, 135.66, 109.72], [5, 8, 87.1, 69.2], [6, 12, 123.82, 108.44], [10, 13, 132.18, 99.22]], [[0, 8, 91.86, 98.28], [1, 3, 161.9, 99.3], [2, 13, 84.4, 126.66], [4, 6, 83.82, 91.3], [5, 7, 102.24, 96.54], [9, 12, 101.28, 89.56], [10, 11, 113.04, 102.3]], [[0, 7, 76.8, 73.2], [1, 10, 204.04, 123.12], [2, 6, 104.54, 63.54], [3, 5, 144.66, 183.9], [4, 9, 127.1, 129.02], [8, 12, 113.62, 67.14], [11, 13, 86.32, 87.26]], [[0, 3, 53.0, 122.52], [1, 11, 113.02, 102.52], [2, 9, 71.18, 68.8], [4, 8, 132.0, 149.76], [5, 10, 74.76, 135.96], [6, 13, 92.24, 113.5], [7, 12, 79.3, 102.58]], [[0, 10], [1, 13], [2, 8], [3, 12], [4, 7], [5, 11], [6, 9]]]};
 const {teams, weeks} = DATA;
+const completed = 13;
+const gamesLeft = 17 - completed;
 const ids = teams.map((_, i) => i);
 const snapshots = [{loss: ids.map(() => 0), sum: ids.map(() => 0), squares: ids.map(() => 0)}];
-for (const week of weeks.slice(0,12)) {
+for (const week of weeks.slice(0,completed)) {
   const prev = snapshots.at(-1);
   const next = Object.fromEntries(Object.entries(prev).map(([key, values]) => [key, [...values]]));
   for (const [a,b,x,y] of week) {
@@ -181,8 +184,8 @@ for (const week of weeks.slice(0,12)) {
   }
   snapshots.push(next);
 }
-const current = snapshots[12];
-const regular = weeks.slice(12).flat();
+const current = snapshots[completed];
+const regular = weeks.slice(completed).flat();
 
 function random(seed) {
   return () => {
@@ -202,9 +205,9 @@ function simulate(week, mode, schedule, trials) {
     return {pairs, pool: ids.filter(i => !used.has(i))};
   });
   const any = new Uint32Array(14), solo = new Uint32Array(14);
-  const splits = ids.map(() => [new Uint32Array(14),new Uint32Array(14)]);
-  const denominators = ids.map(() => [0,0]);
-  const total = new Int16Array(14), results = new Uint8Array(14);
+  const splits = regular.map(() => [new Uint32Array(14),new Uint32Array(14)]);
+  const denominators = regular.map(() => [0,0]);
+  const total = new Int16Array(14), results = new Uint8Array(regular.length);
   let tied=0;
   for (let s=0;s<trials;s++) {
     total.set(loss);
@@ -212,7 +215,7 @@ function simulate(week, mode, schedule, trials) {
       const [a,b]=future[g];
       const side = rng() < probability[a][b] ? 0 : 1;
       total[side === 0 ? b : a]++;
-      if (week===12) { results[g]=side; denominators[g][side]++; }
+      if (week===completed) { results[g]=side; denominators[g][side]++; }
     }
     for (const {pairs,pool} of postseason) {
       for (const [a,b] of pairs) total[rng()<probability[a][b] ? b : a]++;
@@ -235,7 +238,7 @@ function simulate(week, mode, schedule, trials) {
     else tied++;
     for (const i of ids) if (total[i]===max) {
       any[i]++;
-      if (week===12) for (let g=0;g<14;g++) splits[g][results[g]][i]++;
+      if (week===completed) for (let g=0;g<regular.length;g++) splits[g][results[g]][i]++;
     }
   }
   return {any,solo,splits,denominators,tied,trials};
@@ -244,7 +247,7 @@ function simulate(week, mode, schedule, trials) {
 // Exact over the unrestricted schedule envelope. Every set of seven losing teams
 // in a postseason week can be paired with its complement.
 function scenarios() {
-  const table = ids.map(() => Array.from({length:6}, () => ({
+  const table = ids.map(() => Array.from({length:gamesLeft+1}, () => ({
     possible:false, solo:false, miss:false, shareOrMiss:false
   })));
   for (let mask=0; mask<(1<<regular.length); mask++) {
@@ -307,11 +310,14 @@ for (const id of ['standings','panicCards']) {
     if (event.target instanceof HTMLImageElement) event.target.remove();
   },true);
 }
+function rankBySackoRisk() {
+  return [...standings].sort((a,b)=>result.any[b]-result.any[a]);
+}
 function renderPanic() {
   const n=result.trials;
-  const ranked=[...standings].sort((a,b)=>result.any[b]-result.any[a]).slice(0,4);
+  const ranked=rankBySackoRisk().slice(0,4);
   $('panicModel').textContent=$('model').selectedOptions[0].textContent+' · Conditional estimates';
-  $('panicCards').innerHTML=ranked.map(i=>{
+  $('panicCards').innerHTML=ranked.map((i,index)=>{
     const hits=result.any[i];
     const risk=100*hits/n;
     const safe=overall(envelope[i])==='Safe';
@@ -320,14 +326,14 @@ function renderPanic() {
       risk>=25 ? ['🔥🔥','Red alert','#ffab6c'] :
       risk>=10 ? ['⚠️😰','Sweating hard','#ffc66e'] :
       ['👀','On watch','#f5d693'];
-    return '<li class="panic-card" style="--alarm:'+color+'"><span class="panic-tier"><span aria-hidden="true">'+emoji+
+    return '<li class="panic-card" style="--alarm:'+color+'"><span class="panic-tier"><span class="panic-rank">#'+(index+1)+'</span> <span aria-hidden="true">'+emoji+
       '</span> '+label+'</span>'+teamCell(i)+'<strong class="panic-value">'+esc(safe ? '0% exact' : percent(hits,n))+
       '</strong><span class="panic-meter" aria-hidden="true"><span style="width:'+risk+'%"></span></span></li>';
   }).join('');
 }
 function renderRace() {
   const n=result.trials;
-  const rows=standings.map(i=>{
+  const rows=rankBySackoRisk().map(i=>{
     const l=current.loss[i], state=overall(envelope[i]), risk=result.any[i]/n*100;
     const odds=hits=>esc(state==='Safe' ? '0% exact' : percent(hits,n));
     const panic=state==='Safe' ? '0 exact' : risk===0 ? '0 hits' :
@@ -337,8 +343,8 @@ function renderRace() {
     const stat=(label,value,classes)=>'<td role="cell" class="'+classes+'"><span class="mobile-stat-label" aria-hidden="true">'+label+'</span>'+value+'</td>';
     return '<tr role="row"'+(inSpotlight?' class="danger-row"':'')+'><td role="cell" class="cell-team">'+teamCell(i)+'<small class="compare-status"><span aria-hidden="true">'+emoji+
       '</span> '+state+'</small></td>'+
-      stat('Record', (12-l)+'–'+l, 'num cell-record')+
-      stat('Final losses', l+'–'+(l+5), 'num cell-losses')+
+      stat('Record', (completed-l)+'–'+l, 'num cell-record')+
+      stat('Final losses', l+'–'+(l+gamesLeft), 'num cell-losses')+
       '<td role="cell" class="state '+(state==='Safe'?'safe':'')+'"><span class="status-pill"><span aria-hidden="true">'+emoji+
       '</span> '+state+'</span></td>'+
       stat('Any Sacko',odds(result.any[i])+'<span class="compare-bar" aria-hidden="true"><span style="width:'+risk+'%"></span></span>','num any-odds')+
@@ -362,11 +368,11 @@ function renderHistory() {
   const mode=$('model').value;
   const selection=$('marketTeam').value;
   const selected=selection==='bottom' ? standings.slice(0,4) : [Number(selection)];
-  histories[mode] ??= Array.from({length:12},(_,k)=>simulate(k+1,mode,empty,15000));
+  histories[mode] ??= Array.from({length:completed},(_,k)=>simulate(k+1,mode,empty,15000));
   const history=histories[mode];
   const colors=['#ffc66e','#a8d8ff','#f3a6c6','#afe3a6'];
   const dashes=['none','8 4','3 4','9 4 2 4'];
-  const x=k=>49+k*44, y=p=>193-p*1.65;
+  const x=k=>49+k*484/(history.length-1), y=p=>193-p*1.65;
   const grid=[0,25,50,75,100].map(p=>'<line x1="49" x2="533" y1="'+y(p)+'" y2="'+y(p)+'" stroke="#454139"/><text x="42" y="'+(y(p)+4)+'" text-anchor="end">'+p+'%</text>').join('');
   const labels=history.map((_,k)=>'<text x="'+x(k)+'" y="217" text-anchor="middle">W'+(k+1)+'</text>').join('');
   const lines=selected.map((i,index)=>{
@@ -382,15 +388,15 @@ function renderHistory() {
     const change=Math.abs(delta)<.05 ? 'Steady to 0.1 pp' : (delta>0?'+':'−')+Math.abs(delta).toFixed(1)+' pp';
     return '<li><svg width="30" height="12" aria-hidden="true"><line x1="0" x2="30" y1="6" y2="6" stroke="'+colors[index]+
       '" stroke-width="3" stroke-dasharray="'+dashes[index]+'"/></svg><span>'+esc(teams[i].name)+
-      '<strong class="market-stat">'+esc(percent(last.any[i],last.trials))+' in Week 12</strong><small class="market-delta"><span aria-hidden="true">'+
-      icon+'</span> '+change+' vs. Week 11</small></span></li>';
+      '<strong class="market-stat">'+esc(percent(last.any[i],last.trials))+' in Week '+completed+'</strong><small class="market-delta"><span aria-hidden="true">'+
+      icon+'</span> '+change+' vs. Week '+(completed-1)+'</small></span></li>';
   }).join('');
   $('chartTable').innerHTML='<table class="history-table"><thead><tr><th>Any Sacko</th>'+history.map((_,k)=>'<th>W'+(k+1)+'</th>').join('')+
     '</tr></thead><tbody>'+selected.map(i=>'<tr><th scope="row">'+esc(teams[i].name)+'</th>'+
       history.map(r=>'<td>'+esc(percent(r.any[i],r.trials))+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
 }
 function renderRoot() {
-  const i=Number($('rootTeam').value), week=Number($('rootWeek').value), start=(week-13)*7;
+  const i=Number($('rootTeam').value), week=Number($('rootWeek').value), start=(week-completed-1)*7;
   const odds=percent(result.any[i],result.trials);
   $('rootModel').textContent=$('model').selectedOptions[0].textContent+' · '+schedule.flat().length+' of 21 postseason matchups fixed';
   $('rootNote').textContent=overall(envelope[i])==='Safe' ?
@@ -409,13 +415,13 @@ function renderRoot() {
 }
 function renderShare() {
   const mode=$('model').selectedOptions[0].textContent;
-  const leaders=[...standings].sort((a,b)=>result.any[b]-result.any[a]).slice(0,3);
+  const leaders=rankBySackoRisk().slice(0,3);
   const count=schedule.flat().length;
-  const text='*The Olde Guard · Road to Sacko*\nWeek 12 final • Week 13 in progress. Tremendous drama.\n\n'+
+  const text='*The Olde Guard · Road to Sacko*\nWeek 13 final • Week 14 up next. Tremendous drama.\n\n'+
     'Most losses: '+standings.slice(0,3).map(i=>teams[i].name+' ('+current.loss[i]+')').join(', ')+
     '\n\n*Any-Sacko odds · '+mode+'*\n'+leaders.map(i=>'• '+teams[i].name+' '+percent(result.any[i],result.trials)).join('\n')+
     '\nLeague chance of a shared Sacko: '+percent(result.tied,result.trials)+
-    '\n\nFive games left per team. Most losses takes Sacko, including everyone tied. '+
+    '\n\nFour games left per team. Most losses takes Sacko, including everyone tied. '+
     (count===21?'Odds use 21 entered postseason pairings.': count?'Odds use '+count+' entered postseason pairings and randomly fill the remaining slots.':'Odds assume random postseason pairings. The custom postseason schedule is unresolved.')+
     (/^https?:$/.test(location.protocol) && !['localhost','127.0.0.1','[::1]'].includes(location.hostname) ? '\n'+location.href.split('#')[0]:'');
   $('summary').value=text;
@@ -426,7 +432,7 @@ function renderForecast() {
   const key=JSON.stringify([mode,schedule]);
   if (!live.has(key)) {
     if (live.size>=6) live.delete(live.keys().next().value);
-    live.set(key,simulate(12,mode,schedule,40000));
+    live.set(key,simulate(completed,mode,schedule,40000));
   }
   result=live.get(key);
   renderPanic();
